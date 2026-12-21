@@ -42,8 +42,11 @@ Este proyecto corresponde a la Evaluación Final Transversal (EFT) de la asignat
 
 1.Clona el repositorio desde GitHub:
 git clone https://github.com/jgcarrillo-sudo/llanquihue-tour-eft.git
+
 2.Abre el proyecto en IntelliJ IDEA.
+
 3.Verifica que el archivo de persistencia llanquihue_v2.txt esté en el directorio de trabajo del proyecto (se crea automáticamente al guardar o cerrar la ventana si no existe).
+
 4.Ejecuta el método main de ui.VentanaPrincipal (en la v2.0 no existe app/Main.java; el punto de entrada gráfico está en ui/VentanaPrincipal.java).
 
 * Utiliza el formulario para crear registros, el botón Buscar para consultas emergentes por RUT, patente, código de paquete o folio, Ver Todo para el reporte polimórfico, Historial para revisar el Stack y Guardar para respaldar en llanquihue_v2.txt. *
