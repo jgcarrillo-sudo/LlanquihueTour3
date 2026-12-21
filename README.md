@@ -1,4 +1,6 @@
 🧠 Evaluación Final Transversal – Llanquihue Tour v2.0
+
+
 👤 Autor del proyecto
 Nombre completo: José Guillermo Carrillo Marín 
 
