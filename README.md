@@ -11,7 +11,7 @@ Sede: Campus Virtual / Santiago (Macul)
 
 📘 Descripción general del sistema
 
-Este proyecto corresponde a la Evaluación Final Transversal (EFT) de la asignatura Desarrollo Orientado a Objetos I para el caso Llanquihue Tour (agencia de turismo en la comuna de Llanquihue, Región de Los Lagos). La versión 2.0 modela y gestiona personas categorizadas (Persona → Cliente, GuiaTuristico, Proveedor), unidades de transporte (Vehiculo), itinerarios (PaqueteTuristico) y reservas (Reserva), aplicando encapsulamiento, composición (Direccion, Rut), excepción personalizada (RutInvalidoException), herencia, polimorfismo (Registrable, @Override, sobrecarga e instanceof), colecciones (ArrayList, HashMap, Stack) y persistencia en archivo plano llanquihue_v2.txt junto con una interfaz gráfica en Swing (VentanaPrincipal).
+Este proyecto corresponde a la Evaluación Final Transversal (EFT) de la asignatura Desarrollo Orientado a Objetos I para el caso Llanquihue Tour (agencia de turismo en la comuna de Llanquihue, Región de Los Lagos). La versión 3.0 modela y gestiona personas categorizadas (Persona → Cliente, GuiaTuristico, Proveedor), unidades de transporte (Vehiculo), itinerarios (PaqueteTuristico) y reservas (Reserva), aplicando encapsulamiento, composición (Direccion, Rut), excepción personalizada (RutInvalidoException), herencia, polimorfismo (Registrable, @Override, sobrecarga e instanceof), colecciones (ArrayList, HashMap, Stack) y persistencia en archivo plano llanquihue_v2.txt junto con una interfaz gráfica en Swing (VentanaPrincipal).
 
 
 🧱 Estructura general del proyecto
