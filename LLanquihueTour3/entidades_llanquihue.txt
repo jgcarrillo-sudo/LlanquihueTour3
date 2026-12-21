@@ -1,0 +1,4 @@
+VEHICULO;20338519-6;jose;XFH31;2;cibeles 1;los angeles
+VEHICULO;20338519-6;nissan;;4;;los angeles
+GUIA;19906206-8;juan;ingles, español;3;missouri 3885;stgo
+COLABORADOR;12556333-3;diego;pescador;5000.0;libertad 321;buin
